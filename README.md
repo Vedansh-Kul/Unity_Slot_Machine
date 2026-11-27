@@ -3,8 +3,7 @@
 A responsive, 3-reel 2D slot machine game built in **Unity 6.3 LTS (URP)** and exported for **WebGL** (desktop and mobile browsers).
 
 > **🔗 Live Playable Demo (GitHub Pages):**  
-> `https://YOUR_USERNAME.github.io/YOUR_REPO_NAME/Build/WebGL/`  
-> *(Replace with your actual GitHub username and repository name after enabling GitHub Pages.)*
+> `https://Vedansh-Kul.github.io/Unity_Slot_Machine/Build/WebGL/`
 
 ---
 
