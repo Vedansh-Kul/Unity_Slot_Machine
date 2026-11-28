@@ -985,8 +985,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 309, y: -332}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: 148.24, y: -302.09073}
+  m_SizeDelta: {x: 232.282, y: 89.82}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &797493678
 MonoBehaviour:
@@ -1261,8 +1261,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -286, y: -332}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: -148.24, y: -302.09073}
+  m_SizeDelta: {x: 232.282, y: 89.82}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1034395889
 MonoBehaviour:
@@ -1502,9 +1502,9 @@ MonoBehaviour:
   - {fileID: 1464089648}
   - {fileID: 420966378}
   startingBalance: 500
-  currentBet: 50
-  minBet: 10
-  maxBet: 200
+  currentBet: 100
+  minBet: 100
+  maxBet: 300
   maxJackpotMultiplier: 3
   premiumPairMultiplier: 2
   standardPairMultiplier: 1.5
@@ -1566,8 +1566,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 200, y: 50}
+  m_AnchoredPosition: {x: -0.000030518, y: -0.000011444}
+  m_SizeDelta: {x: 528.771, y: 89.232}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1438769914
 MonoBehaviour:
@@ -1598,8 +1598,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4293722367
+  m_fontColor: {r: 1, g: 0, b: 0.92925644, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -2315,8 +2315,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 99, y: 17.339}
-  m_SizeDelta: {x: -617.722, y: -557.73}
+  m_AnchoredPosition: {x: 95.487, y: 55.694}
+  m_SizeDelta: {x: -804.204, y: -634.44}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2075439807
 MonoBehaviour:
@@ -2331,7 +2331,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.58431375}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
