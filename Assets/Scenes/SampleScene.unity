@@ -1466,8 +1466,8 @@ MonoBehaviour:
   leverPressedObject: {fileID: 170010330}
   leverPullDuration: 0.25
   refillPopup: {fileID: 2075439805}
-  yesRefillButton: {fileID: 0}
-  noRefillButton: {fileID: 0}
+  yesRefillButton: {fileID: 1034395889}
+  noRefillButton: {fileID: 797493678}
 --- !u!114 &1202194189
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1501,7 +1501,7 @@ MonoBehaviour:
   - {fileID: 5482469121131590163}
   - {fileID: 1464089648}
   - {fileID: 420966378}
-  startingBalance: 1000
+  startingBalance: 500
   currentBet: 50
   minBet: 10
   maxBet: 200
@@ -2315,8 +2315,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 99, y: 17.339}
+  m_SizeDelta: {x: -617.722, y: -557.73}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2075439807
 MonoBehaviour:
