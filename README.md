@@ -16,7 +16,7 @@ This project is a classic 3-reel, 4-symbol slot machine built with a clean, modu
 * **Adjust Bet:** Use the **Bet +** and **Bet -** buttons (adjusts wager by `10` credits, clamped between `10` and `200`).
 
 ### Core Mechanics & Paytable
-Players start with **1,000 credits** and a default bet of **50 credits**. Each reel spins with staggered stop timing (`baseSpinDuration` + `reelStopDelay`) for a classic casino feel.
+Players start with **500 credits** and a default bet of **100 credits**. Each reel spins with staggered stop timing (`baseSpinDuration` + `reelStopDelay`) for a classic casino feel.
 
 | Outcome | Condition | Payout |
 | :--- | :--- | :--- |
